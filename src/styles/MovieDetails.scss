@@ -1,0 +1,194 @@
+#movieDetails {
+  padding: 60px 0;
+  .movieDetails {
+    display: flex;
+    justify-content: space-around;
+    align-items: flex-start;
+    &--card {
+      width: 400px;
+      height: 600px;
+      position: relative;
+      padding: 10px;
+      border: 2px solid grey;
+      border-radius: 10px;
+      img {
+        width: 400px;
+        height: 600px;
+        object-fit: cover;
+      }
+    }
+    &--title {
+      margin-top: 60px;
+      width: 600px;
+      display: flex;
+      align-items: flex-start;
+      flex-direction: column;
+      gap: 20px;
+      color: #fff;
+      l h1 {
+        font-size: 35px;
+        font-weight: 700;
+        span {
+          font-size: 25px;
+          font-weight: 400;
+        }
+      }
+      &__name {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 20px;
+        margin: 10px 0;
+        &--icon {
+          margin-right: 30px;
+          font-size: 38px;
+          color: #fff;
+        }
+        h3 {
+          font-size: 30px;
+        }
+        &--rate {
+          padding: 4px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 50px;
+          height: 50px;
+          border-radius: 50%;
+          background: black;
+          h1 {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: black;
+            font-size: 20px;
+            span {
+              font-size: 18px;
+            }
+          }
+        }
+      }
+      .tagline {
+        font-size: 30px;
+      }
+      .overview {
+        font-size: 20px;
+        line-height: 1.4;
+      }
+    }
+  }
+}
+.movieDetails--backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  z-index: 1000;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(2px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  &__cards {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    &--card {
+      position: relative;
+      display: flex;
+      align-items: center;
+      width: 800px;
+      height: 600px;
+      background: #fff;
+      border-radius: 12px;
+      padding: 5px;
+      img {
+        border-radius: 12px;
+        width: 400px;
+        height: 600px;
+        object-fit: cover;
+      }
+      &__title {
+        padding: 80px 30px;
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: space-between;
+        width: 100%;
+        gap: 20px;
+        h3 {
+          width: 100%;
+          display: flex;
+          justify-content: space-between;
+          gap: 20px;
+          font-weight: 600;
+          font-size: 18px;
+          color: #212121;
+        }
+        form {
+          padding: 30px 0;
+          display: flex;
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 40px;
+          h4 {
+            width: 340px;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 6px;
+            font-weight: 600;
+            font-size: 18px;
+            color: #212121;
+            span {
+              font-weight: 300;
+              font-size: 14px;
+              color: #807d7d;
+              width: 100%;
+              display: flex;
+              justify-content: space-between;
+            }
+            label {
+              font-weight: 300;
+              font-size: 14px;
+              color: #807d7d;
+            }
+            select {
+              padding: 10px;
+              border-radius: 7px;
+              outline: none;
+              width: 100%;
+              option {
+                border-radius: 7px;
+                height: 30px;
+              }
+            }
+          }
+        }
+        &--rightLeft {
+          width: 100%;
+          display: flex;
+          justify-content: space-between;
+        }
+        hr {
+          width: 100%;
+        }
+      }
+      &__close {
+        position: absolute;
+        top: 10px;
+        right: 10px;
+        font-size: 26px;
+        color: #212121;
+        cursor: pointer;
+      }
+    }
+  }
+}

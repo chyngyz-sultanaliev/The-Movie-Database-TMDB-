@@ -1,0 +1,101 @@
+#favorite {
+  padding: 40px 0;
+  .favorite-cards{
+    height: 500px;
+    overflow-y: scroll;
+    scrollbar-width: none;
+  }
+  .favorite {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    justify-self: center;
+    position: relative;
+    margin-bottom: 30px;
+    hr {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 99%;
+      margin: -17px 0px;
+      height: 2px;
+      background: grey;
+      border: 2px solid grey;
+      border-radius: 10px;
+    }
+    &--card {
+      width: 200px;
+      height: 300px;
+      position: relative;
+      padding: 6px;
+      border: 2px solid grey;
+      border-radius: 10px;
+      img {
+        width: 200px;
+        height: 300px;
+        object-fit: cover;
+      }
+    }
+    &--title {
+      width: 800px;
+      display: flex;
+      align-items: flex-start;
+      flex-direction: column;
+      gap: 2px;
+      h1 {
+        font-size: 25px;
+        font-weight: 600;
+        span {
+          font-size: 18px;
+          font-weight: 400;
+        }
+      }
+      &__name {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 18px;
+        margin: 10px 0;
+        &--icon {
+          margin-right: 30px;
+          font-size: 22px;
+          color: #032541;
+        }
+        h3 {
+          font-size: 18px;
+        }
+        &--rate {
+          padding: 4px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          width: 40px;
+          height: 40px;
+          border-radius: 50%;
+          background: black;
+          h1 {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            background: black;
+            font-size: 16px;
+            span {
+              font-size: 14px;
+            }
+          }
+        }
+      }
+      .tagline {
+        font-size: 20px;
+      }
+      .overview {
+        font-size: 16px;
+        line-height: 1.4;
+      }
+    }
+  }
+}

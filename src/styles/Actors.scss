@@ -1,0 +1,63 @@
+#actors {
+  padding: 20px 0;
+  h1 {
+    margin: 20px;
+    font-size: 30px;
+    font-weight: 600;
+  }
+  .actors {
+    padding: 30px 0;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    overflow-x: auto;
+    scrollbar-width: none;
+    gap: 20px;
+    button {
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      background-color: #212020;
+      color: #fff;
+      font-size: 16px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: background-color 0.3s;
+      &:hover {
+        background-color: #fff;
+        color: #212020;
+        border: 1px solid #212020;
+      }
+    }
+    &--card {
+      width: 190px;
+      height: 350px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgb(174, 171, 171);
+      img {
+        border-top-left-radius: 12px;
+        border-top-right-radius: 12px;
+        width: 190px;
+        height: 220px;
+        object-fit: cover;
+      }
+      &__text {
+        padding: 10px;
+        display: flex;
+        flex-direction: column;
+        gap: 5px;
+        h2 {
+          width: 170px;
+          font-size: 20px;
+          font-weight: 600;
+        }
+        h4 {
+          width: 170px;
+          font-size: 14px;
+          line-height: 1.4;
+          color: #666;
+        }
+      }
+    }
+  }
+}

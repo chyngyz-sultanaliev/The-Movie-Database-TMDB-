@@ -1,0 +1,59 @@
+#hero {
+  position: relative;
+  .hero {
+    &--section1 {
+      height: 400px;
+      width: 100%;
+      background: rgba(0, 0, 0, 0.4);
+      h1 {
+        padding: 100px 0 0 200px;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+        font-size: 50px;
+        font-weight: 600;
+        color: #fff;
+        span {
+          font-size: 25px;
+          font-weight: 500;
+          color: #fff;
+        }
+      }
+      &__input {
+        width: 100%;
+        height: 50px;
+        position: relative;
+        margin-left: 200px;
+        input {
+          padding-left: 20px;
+          margin-top: 30px;
+          width: 70%;
+          height: 50px;
+          border-radius: 50px;
+          outline: none;
+          border: none;
+        }
+        button {
+          position: absolute;
+          left: 1111px;
+          top: 30px;
+          width: 100px;
+          height: 50px;
+          border-radius: 50px;
+          outline: none;
+          border: none;
+          color: #fff;
+          font-size: 20px;
+          background-color: #00dbde;
+          background-image: linear-gradient(90deg, #00dbde 0%, #fc00ff 100%);
+          transition: 0.8s ease-in-out;
+          cursor: pointer;
+        }
+        button:active {
+          color: #000;
+          background-image: linear-gradient(90deg, #00dbde 0%, #fc00ff 100%);
+        }
+      }
+    }
+  }
+}
